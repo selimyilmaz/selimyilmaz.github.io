@@ -1,10 +1,11 @@
 # 🌐 Selim YILMAZ — Proje & Repository Kataloğu
 
 [![Canlı Portfolyo](https://img.shields.io/badge/Canlı_Vitrin-selimyilmaz.github.io-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://selimyilmaz.github.io)
+[![Web Sitesi & Blog](https://img.shields.io/badge/Web_%26_Blog-selimyilmaz.com-FF6B1A?style=for-the-badge&logo=safari&logoColor=white)](https://selimyilmaz.com)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-selimyilmaz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/selimyilmaz)
 [![İletişim](https://img.shields.io/badge/E--Posta-iletisim%40selimyilmaz.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iletisim@selimyilmaz.com)
 
-Bu depo, **Selim YILMAZ** (Senior Web & Mobile Full-Stack Developer) tarafından geliştirilen mobil uygulamalar, kurumsal B2B finans/sağlık sistemleri, WebRTC tabanlı monorepo çözümleri, 100+ kurumsal web sitesi ve özel yazılım araçlarını içeren 17 temel mimarinin merkezi kataloğudur.
+Bu depo, **Selim YILMAZ** (Senior Web & Mobile Full-Stack Developer) tarafından 25+ yıllık deneyimle farklı sektörlerde hayata geçirilen 150'yi aşkın web sitesi, portal ve web uygulamasının yanı sıra; kurum içi yazılım çözümleri, sağlık bilişimi, finans, WebRTC, ses/medya akışı, SaaS ve mobil uygulamaları (Flutter, Android TV / Auto) içeren 17 temel mimarinin merkezi kataloğudur.
 
 > 🚀 **İnteraktif Canlı Vitrin:** Tüm projelerin ekran görüntüleri, canlı filtrelemeleri ve detaylı teknik dökümleri için **[selimyilmaz.github.io](https://selimyilmaz.github.io)** adresini ziyaret edebilirsiniz.
 
@@ -57,11 +58,12 @@ Sağlık kuruluşları, mesleki birlikler ve sivil toplum dernekleri için geli�
 
 ---
 
-## 🌐 5. Vitrin Dışındaki 100+ Kurumsal Web Sitesi & Özel Çözümler
+## 🌐 5. Vitrin Dışındaki 150+ Web Sitesi, Portal & Özel Çözümler
 
-Bu katalogda listelenen 17 çekirdek mimarinin yanı sıra; 15 yılı aşkın süredir kamu kurumları, üniversiteler, tıp kongreleri, sivil toplum kuruluşları ve özel sektör firmaları için geliştirilmiş geniş bir yazılım portföyü bulunmaktadır:
+Bu katalogda listelenen 17 çekirdek mimarinin yanı sıra; 25+ yıllık süreçte farklı sektörlerden kamu kurumları, üniversiteler, sağlık kuruluşları, tıp kongreleri, sivil toplum kuruluşları ve özel sektör firmaları için geliştirilmiş geniş bir yazılım portföyü bulunmaktadır:
 
-- **100+ Kurumsal Web Sitesi & Portal:** Üniversite birimleri, ulusal kongreler, dernekler ve kurumsal firmalar için yüksek performanslı, SEO odaklı ve modern responsive web siteleri.
+- **150+ Web Sitesi, Portal & Web Uygulaması:** Farklı sektörlerde üniversite birimleri, ulusal kongreler, dernekler ve kurumsal firmalar için yüksek performanslı, SEO odaklı ve modern responsive web siteleri ile özel web uygulamaları.
+- **Kurum İçi Yazılım Çözümleri:** Kurumların günlük operasyonları, raporlama, lisanslama ve finansal hesaplama süreçlerine özel geliştirilen masaüstü ve web panelleri.
 - **Özel REST API & Mikro Servisler:** Çeşitli kurumsal platformlar arasında güvenli veri transferi ve eşitleme sağlayan arka plan servisleri.
 - **E-Ticaret & Dijital Tahsilat Modülleri:** Güvenli ödeme ağ geçitleri, faturalandırma ve abonelik yönetim sistemleri.
 - **Otomasyon & Veri Kazıma (Scraping) Botları:** Periyodik veri işleme, cron görevleri ve iş akışı otomasyon araçları.
