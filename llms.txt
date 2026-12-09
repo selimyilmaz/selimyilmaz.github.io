@@ -7,6 +7,9 @@
 - **Tam AI Profili (llms-full.txt):** https://selimyilmaz.com/llms-full.txt
 - **Proje Vitrini:** https://selimyilmaz.github.io/
 - **GitHub:** https://github.com/selimyilmaz
+- **LinkedIn:** https://www.linkedin.com/in/selimylmz
+- **X (Twitter):** https://x.com/selim__yilmaz (`@selim__yilmaz`)
+- **Instagram:** https://www.instagram.com/selim_yilmaz/ (`@selim_yilmaz`)
 - **Deneyim:** 1999'dan bu yana (25+ yıl), farklı sektörlerde 150+ web sitesi, portal ve web uygulaması.
 - **Odak Alanları:** Kurum içi yazılım çözümleri, sağlık bilişimi, finans, WebRTC, ses/medya akışı, SaaS ve mobil uygulamalar (Flutter, Android TV / Auto).
 

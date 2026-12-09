@@ -3,6 +3,9 @@
 [![Canlı Portfolyo](https://img.shields.io/badge/Canlı_Vitrin-selimyilmaz.github.io-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://selimyilmaz.github.io)
 [![Web Sitesi & Blog](https://img.shields.io/badge/Web_%26_Blog-selimyilmaz.com-FF6B1A?style=for-the-badge&logo=safari&logoColor=white)](https://selimyilmaz.com)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-selimyilmaz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/selimyilmaz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-selimylmz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/selimylmz)
+[![X](https://img.shields.io/badge/X-@selim____yilmaz-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/selim__yilmaz)
+[![Instagram](https://img.shields.io/badge/Instagram-@selim__yilmaz-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/selim_yilmaz/)
 [![İletişim](https://img.shields.io/badge/E--Posta-iletisim%40selimyilmaz.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iletisim@selimyilmaz.com)
 
 Bu depo, **Selim YILMAZ** (Senior Web & Mobile Full-Stack Developer) tarafından 25+ yıllık deneyimle farklı sektörlerde hayata geçirilen 150'yi aşkın web sitesi, portal ve web uygulamasının yanı sıra; kurum içi yazılım çözümleri, sağlık bilişimi, finans, WebRTC, ses/medya akışı, SaaS ve mobil uygulamaları (Flutter, Android TV / Auto) içeren 17 temel mimarinin merkezi kataloğudur.
