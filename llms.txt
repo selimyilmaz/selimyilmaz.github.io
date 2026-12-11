@@ -1,6 +1,6 @@
 # Selim Yılmaz — Proje Vitrini (selimyilmaz.github.io)
 
-> Bu sayfa, Bursa merkezli yazılım geliştirici **Selim Yılmaz**'ın (`https://selimyilmaz.com/`) interaktif proje vitrini ve 17 amiral yazılım mimarisinin kataloğudur.
+> Bu sayfa, Bursa merkezli yazılım geliştirici **Selim Yılmaz**'ın (`https://selimyilmaz.com/`) interaktif proje vitrini ve 18 amiral yazılım mimarisinin kataloğudur.
 
 ## Ana Kimlik ve Resmi Adresler
 - **Ana Web Sitesi ve Blog:** https://selimyilmaz.com/
@@ -15,11 +15,11 @@
 - **Odak Alanları:** Kurum içi yazılım çözümleri, sağlık bilişimi, finans, WebRTC, ses/medya akışı, SaaS ve mobil uygulamalar (Flutter, Android TV / Auto).
 
 ## Öne Çıkan Projeler
-- **SeeDIO PRIME** (Android, TV, Auto): Flutter & Kotlin Native ses görselleştiricili, 18 dilli canlı radyo ve ses akışı platformu.
+- **SeeDIO PRIME** (Android, TV, Auto): Flutter & Kotlin Native ses görselleştiricili, 17 dilli canlı radyo ve ses akışı platformu.
 - **SeeCORE** (Windows, macOS, Android, iOS): C# .NET 8, Swift, Flutter, WebRTC uzak masaüstü monoreposu.
 - **Ek Ödeme Analiz Sistemi** (Web, Android, iOS): Sağlık kurumları için 2547 mevzuatına uyumlu analiz ve hekim mobil bordro simülatörü.
 - **FinSee** (Web, Android): BIST, TEFAS ve kripto canlı veri akışlı bütçe & portföy platformu.
 - **DoktorDesk** (Web, Android, iOS): Klinikler için randevu, yönetim paneli ve mobil personel SaaS monoreposu.
 - **SeeIBAN** (Android): Kamera OCR ile IBAN tarama, MOD-97 doğrulama ve 25+ banka tespiti.
 - **SeeMAP / SeeSKY / SeeMusic / SeeDRIVE / SeeEditor Pro / CandySlicer**: Flutter mobil, TV ve Android Auto uygulama ekosistemi.
-- **Kira & Mülk Takip / STK & Dernek Dijital Yönetim / Medikal STK SaaS / Sertifika Doğrulama**: PHP 8 / MySQL / Flutter kurumsal çözümler.
+- **Kira & Mülk Takip / STK & Dernek Dijital Yönetim / Medikal STK SaaS / Sertifika Doğrulama / Akıllı Sohbet**: PHP 8 / MySQL / Flutter kurumsal çözümler.

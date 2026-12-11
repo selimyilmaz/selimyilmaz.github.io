@@ -3,7 +3,7 @@
 /**
  * Selim YILMAZ Portfolio — Automated Project Version Synchronizer
  * -------------------------------------------------------------
- * Fetches latest releases and tags across all 17 portfolio repositories
+ * Fetches latest releases and tags across all 18 portfolio repositories
  * using the GitHub REST API, safely parses semantic versions,
  * prevents unintended downgrades, and updates `assets/js/projects-data.js`.
  *
@@ -311,6 +311,15 @@ const PROJECT_CONFIGS = [
     id: 'wp-sertifika-dogrulama',
     resolver: async (current) => {
       const raw = await getHighestVersionForRepo('selimyilmaz', 'WP-tmrtder-sertifika-sorgulama');
+      const newV = raw ? normalizeV(raw) : null;
+      if (newV && compareSemver(newV, current) >= 0) return newV;
+      return current;
+    }
+  },
+  {
+    id: 'akilli-sohbet',
+    resolver: async (current) => {
+      const raw = await getHighestVersionForRepo('selimyilmaz', 'WP_Saglik_Asistani');
       const newV = raw ? normalizeV(raw) : null;
       if (newV && compareSemver(newV, current) >= 0) return newV;
       return current;

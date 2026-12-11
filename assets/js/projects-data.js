@@ -6,6 +6,11 @@
 const PROJECTS_DATA = [
   {
     id: 'doktordesk',
+    access: {
+      title: 'DoktorDesk’i yakından tanıyın',
+      text: 'Özellikler ve ayrıntılı bilgi ürünün kendi sitesinde.',
+      cta: { label: 'doktordesk.com’a gidin', url: 'https://doktordesk.com/' }
+    },
     title: 'DoktorDesk (Monorepo)',
     category: 'system',
     categoryLabel: 'Klinik & Sağlık SaaS',
@@ -28,6 +33,11 @@ const PROJECTS_DATA = [
   },
   {
     id: 'seecore',
+    access: {
+      title: 'SeeCORE’u denemek ister misiniz?',
+      text: 'SeeCORE’a erişim talep üzerine veriliyor. Kendinizden, kullanacağınız platformlardan ve kullanım amacınızdan kısaca söz edin; size e-postayla dönüş yapayım.',
+      cta: { label: 'E-postayla talep gönderin', url: 'mailto:bilgi@selimyilmaz.com?subject=SeeCORE%20deneme%20talebi&body=Merhaba%2C%0A%0ASeeCORE%27u%20denemek%20istiyorum.%0A%0AAd%20soyad%20%2F%20kurum%3A%0AKullanaca%C4%9F%C4%B1m%20platformlar%20(Windows%2C%20macOS%2C%20Android%2C%20iOS)%3A%0AKullan%C4%B1m%20amac%C4%B1m%3A%0A' }
+    },
     title: 'SeeCORE (Monorepo)',
     category: 'system',
     categoryLabel: 'Sistem & Uzak Masaüstü',
@@ -51,6 +61,15 @@ const PROJECTS_DATA = [
 
   {
     id: 'seedio-prime',
+    access: {
+      title: 'Teste katılın',
+      text: 'SeeDIO Prime şu anda Google Play’de kapalı testte. Katılmak için üç adımı sırayla, aynı Google hesabıyla tamamlayın. İndirme sayfası ilk iki adımdan sonra açılır.',
+      steps: [
+        { label: 'Google grubuna katılın', url: 'https://groups.google.com/g/seedio-prime-testers' },
+        { label: 'Test davetini kabul edin', url: 'https://play.google.com/apps/testing/com.see.seedioprime' },
+        { label: 'Google Play’den indirin', url: 'https://play.google.com/store/apps/details?id=com.see.seedioprime' }
+      ]
+    },
     title: 'SeeDIO PRIME',
     category: 'mobile',
     categoryLabel: 'Mobil & Streaming',
@@ -68,12 +87,21 @@ const PROJECTS_DATA = [
       'Donanım seviyesinde çalışan gerçek zamanlı Kotlin ses spektrum görselleştiricisi',
       'Android Auto için sürüş güvenliğine uygun sade arayüz kontrolleri',
       'Android TV için uzaktan kumanda D-Pad navigasyon optimizasyonu',
-      '18 dilde tam yerelleştirme (i18n) ve 35+ sürümlük kesintisiz geliştirme'
+      '17 dilde tam yerelleştirme (i18n) ve 35+ sürümlük kesintisiz geliştirme'
     ]
   },
 
   {
     id: 'seeiban',
+    access: {
+      title: 'Teste katılın',
+      text: 'SeeIBAN şu anda Google Play’de kapalı testte. Katılmak için üç adımı sırayla, aynı Google hesabıyla tamamlayın. İndirme sayfası ilk iki adımdan sonra açılır.',
+      steps: [
+        { label: 'Google grubuna katılın', url: 'https://groups.google.com/g/seeiban-testers' },
+        { label: 'Test davetini kabul edin', url: 'https://play.google.com/apps/testing/com.see.seeiban' },
+        { label: 'Google Play’den indirin', url: 'https://play.google.com/store/apps/details?id=com.see.seeiban' }
+      ]
+    },
     title: 'SeeIBAN',
     category: 'mobile',
     categoryLabel: 'Fintech & OCR',
@@ -162,6 +190,15 @@ const PROJECTS_DATA = [
   },
   {
     id: 'seesky',
+    access: {
+      title: 'Teste katılın',
+      text: 'SeeSKY şu anda Google Play’de kapalı testte. Katılmak için üç adımı sırayla, aynı Google hesabıyla tamamlayın. İndirme sayfası ilk iki adımdan sonra açılır.',
+      steps: [
+        { label: 'Google grubuna katılın', url: 'https://groups.google.com/g/seesky' },
+        { label: 'Test davetini kabul edin', url: 'https://play.google.com/apps/testing/com.see.seesky' },
+        { label: 'Google Play’den indirin', url: 'https://play.google.com/store/apps/details?id=com.see.seesky' }
+      ]
+    },
     title: 'SeeSKY',
     category: 'mobile',
     categoryLabel: 'Hava Durumu & Mobil',
@@ -267,6 +304,29 @@ const PROJECTS_DATA = [
       'Sahte belgeleri engelleyen kriptografik doğrulama kodu altyapısı'
     ]
   },
+  {
+    id: 'akilli-sohbet',
+    title: 'Akıllı Sohbet (Sağlık Asistanı)',
+    category: 'tools',
+    categoryLabel: 'Yapay Zekâ & Sohbet',
+    platforms: ['WordPress Plugin'],
+    version: 'v1.3.0',
+    status: 'Canlı Eklenti',
+    tagline: 'Sağlık Kurumları İçin Hibrit Sohbet ve Danışma Asistanı',
+    description: 'Hastane ve kliniklerin web sitelerinde sık sorulan soruları yanıtlayan WordPress eklentisidir. Bilinen soruları kendi soru-cevap veritabanından anında yanıtlar; yanıtı bulunmayan sorularda, isteğe bağlı yapay zekâ desteği sitenin yayınlanmış içeriklerinden yanıt üretir.',
+    stack: ['PHP 8.1+', 'WordPress Plugin API', 'MySQL / MariaDB', 'Vanilla JS', 'OpenAI API', 'REST API'],
+    accent: '#10B981',
+    iconType: 'svg',
+    iconSvg: '<svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"></path><path stroke-linecap="round" d="M8.5 11.5h.01M12.5 11.5h.01M16.5 11.5h.01"></path></svg>',
+    iconBg: 'linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(6, 182, 212, 0.1))',
+    highlights: [
+      'Türkçe karakterlere duyarlı, anahtar kelime ve önceliğe göre çalışan eşleştirme motoru',
+      'Ziyaretçinin beğendiği yapay zekâ yanıtlarını soru-cevap veritabanına ekleyen öğrenme döngüsü',
+      'Sohbet açılırken gösterilen, özelleştirilebilir KVKK bilgilendirme metni',
+      'Kod gerektirmeyen yönetim paneli, JSON ile toplu aktarım ve REST API'
+    ]
+  },
+
   {
     id: 'kira-takip',
     title: 'Kira & Mülk Yönetim Sistemi',

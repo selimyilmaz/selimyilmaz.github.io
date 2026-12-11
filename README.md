@@ -7,9 +7,9 @@
 [![X](https://img.shields.io/badge/X-@selim____yilmaz-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/selim__yilmaz)
 [![Instagram](https://img.shields.io/badge/Instagram-@selim__yilmaz-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/selim_yilmaz/)
 [![About.me](https://img.shields.io/badge/About.me-selimyilmaz-00A98F?style=for-the-badge&logo=aboutdotme&logoColor=white)](https://about.me/selimyilmaz)
-[![İletişim](https://img.shields.io/badge/E--Posta-iletisim%40selimyilmaz.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iletisim@selimyilmaz.com)
+[![İletişim](https://img.shields.io/badge/E--Posta-bilgi%40selimyilmaz.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bilgi@selimyilmaz.com)
 
-Bu depo, **Selim YILMAZ** (Senior Web & Mobile Full-Stack Developer) tarafından 25+ yıllık deneyimle farklı sektörlerde hayata geçirilen 150'yi aşkın web sitesi, portal ve web uygulamasının yanı sıra; kurum içi yazılım çözümleri, sağlık bilişimi, finans, WebRTC, ses/medya akışı, SaaS ve mobil uygulamaları (Flutter, Android TV / Auto) içeren 17 temel mimarinin merkezi kataloğudur.
+Bu depo, **Selim YILMAZ** (Yazılım Geliştirici — Web, Mobil & Kurumsal) tarafından 25+ yıllık deneyimle farklı sektörlerde hayata geçirilen 150'yi aşkın web sitesi, portal ve web uygulamasının yanı sıra; kurum içi yazılım çözümleri, sağlık bilişimi, finans, WebRTC, ses/medya akışı, SaaS ve mobil uygulamaları (Flutter, Android TV / Auto) içeren 18 temel mimarinin merkezi kataloğudur.
 
 > 🚀 **İnteraktif Canlı Vitrin:** Tüm projelerin ekran görüntüleri, canlı filtrelemeleri ve detaylı teknik dökümleri için **[selimyilmaz.github.io](https://selimyilmaz.github.io)** adresini ziyaret edebilirsiniz.
 
@@ -19,7 +19,7 @@ Bu depo, **Selim YILMAZ** (Senior Web & Mobile Full-Stack Developer) tarafından
 
 | Proje | Platform | Sürüm | Teknoloji | Açıklama |
 | :--- | :--- | :--- | :--- | :--- |
-| **SeeDIO PRIME** | Android • TV • Auto | `v1.42.2` | `Flutter` `Kotlin Native` `Dart` | Donanım seviyesinde çalışan gerçek zamanlı Kotlin ses görselleştiricili, 18 dilli radyo ve streaming platformu. |
+| **SeeDIO PRIME** | Android • TV • Auto | `v1.42.2` | `Flutter` `Kotlin Native` `Dart` | Donanım seviyesinde çalışan gerçek zamanlı Kotlin ses görselleştiricili, 17 dilli radyo ve streaming platformu. |
 | **SeeIBAN** | Android | `v1.1.8` | `Flutter` `ML Kit OCR` `SQLite` | Kamera OCR ile anlık IBAN tarama, MOD-97 algoritmasıyla doğrulama, 25+ banka tespiti ve biyometrik kilitli cüzdan. |
 | **SeeMAP** | Android • Android Auto | `v3.1.5` | `Flutter` `Hive` `Firebase` | Android Auto entegrasyonlu, internetsiz çalışan (offline-first) akıllı konum, tarla sınırı ve rota yönetim defteri. |
 | **SeeSKY** | Android | `v1.23.3` | `Flutter` `Weather API` `Canvas` | Canlı akan gökyüzü animasyonları, <50ms anlık sensör verisi ve doğal dilde bağlamsal hava durumu özeti. |
@@ -59,12 +59,13 @@ Sağlık kuruluşları, mesleki birlikler ve sivil toplum dernekleri için geli�
 | **Medikal STK Üye & Evrak** | Web (SaaS) | `v1.4.1` | `PHP 8.0+` `MySQL` `Vanilla CSS` | Sağlık meslek dernekleri için üye sicili, hastane çalışma yeri takibi, aidat ve barkodlu/doğrulamalı resmi belge üretim altyapısı. |
 | **Medikal STK Mobil Portal** | Android • iOS | `v1.0.6` | `Flutter` `Dart` `REST API` | Sağlık profesyonelleri için bilimsel rehberler, güncel mevzuat, kongre kayıt takvimi ve anlık duyuru platformu. |
 | **Sertifika Doğrulama & PDF** | WordPress Plugin | `v1.2.1` | `PHP 7.4+` `WordPress` `PDF Engine` | Sempozyum, kongre ve eğitim katılımcılarının T.C. Kimlik / Kod ile sertifika doğrulamasını ve dinamik PDF olarak indirmesini sağlayan eklenti. |
+| **Akıllı Sohbet (Sağlık Asistanı)** | WordPress Plugin | `v1.3.0` | `PHP 8.1+` `WordPress` `Vanilla JS` `OpenAI API` | Sağlık kurumlarının web siteleri için sık sorulan soruları kendi veritabanından, gerektiğinde yapay zekâ desteğiyle yanıtlayan sohbet ve danışma eklentisi. |
 
 ---
 
 ## 🌐 5. Vitrin Dışındaki 150+ Web Sitesi, Portal & Özel Çözümler
 
-Bu katalogda listelenen 17 çekirdek mimarinin yanı sıra; 25+ yıllık süreçte farklı sektörlerden kamu kurumları, üniversiteler, sağlık kuruluşları, tıp kongreleri, sivil toplum kuruluşları ve özel sektör firmaları için geliştirilmiş geniş bir yazılım portföyü bulunmaktadır:
+Bu katalogda listelenen 18 çekirdek mimarinin yanı sıra; 25+ yıllık süreçte farklı sektörlerden kamu kurumları, üniversiteler, sağlık kuruluşları, tıp kongreleri, sivil toplum kuruluşları ve özel sektör firmaları için geliştirilmiş geniş bir yazılım portföyü bulunmaktadır:
 
 - **150+ Web Sitesi, Portal & Web Uygulaması:** Farklı sektörlerde üniversite birimleri, ulusal kongreler, dernekler ve kurumsal firmalar için yüksek performanslı, SEO odaklı ve modern responsive web siteleri ile özel web uygulamaları.
 - **Kurum İçi Yazılım Çözümleri:** Kurumların günlük operasyonları, raporlama, lisanslama ve finansal hesaplama süreçlerine özel geliştirilen masaüstü ve web panelleri.
@@ -77,7 +78,7 @@ Bu katalogda listelenen 17 çekirdek mimarinin yanı sıra; 25+ yıllık süreç
 
 ## 🤖 6. Otomatik Sürüm Senkronizasyonu (GitHub Actions & CI/CD)
 
-Bu depodaki tüm proje sürüm bilgileri ([assets/js/projects-data.js](assets/js/projects-data.js)), ilgili kaynak depoların (17 repository) GitHub Releases ve Tags API'leri taranarak **tamamen otomatik** olarak senkronize edilir:
+Bu depodaki tüm proje sürüm bilgileri ([assets/js/projects-data.js](assets/js/projects-data.js)), ilgili kaynak depoların (18 repository) GitHub Releases ve Tags API'leri taranarak **tamamen otomatik** olarak senkronize edilir:
 
 - **Zamanlanmış Görev (Cron):** Her gün 03:00 UTC'de GitHub Actions (`.github/workflows/sync-versions.yml`) arka planda çalışarak yeni bir release veya tag yayınlanmışsa sürüm dökümünü günceller ve depoya otomatik commit gönderir.
 - **Manuel Tetikleme (Workflow Dispatch):** GitHub Actions sekmesinden tek tıkla *"Run workflow"* butonu ile istenildiği an çalıştırılabilir.

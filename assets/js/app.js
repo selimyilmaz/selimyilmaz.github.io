@@ -18,6 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const modalPlatforms = document.getElementById('modalPlatforms');
   const modalTagline = document.getElementById('modalTagline');
   const modalDesc = document.getElementById('modalDesc');
+  const modalAccess = document.getElementById('modalAccess');
   const modalFeatures = document.getElementById('modalFeatures');
   const modalStack = document.getElementById('modalStack');
   const modalClose = document.getElementById('modalClose');
@@ -211,6 +212,33 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // "Teste katılın" / "Talep gönderin" block, shown only for projects that define `access`
+  function renderAccess(access) {
+    const linkAttrs = (url) => url.startsWith('mailto:')
+      ? `href="${url}"`
+      : `href="${url}" target="_blank" rel="noopener"`;
+
+    const steps = access.steps ? `
+      <ol class="access-steps">
+        ${access.steps.map((s, i) => `
+          <li>
+            <a class="access-step" ${linkAttrs(s.url)}>
+              <span class="access-step-num" aria-hidden="true">${i + 1}</span>
+              <span class="access-step-label">${s.label}</span>
+              <span class="access-step-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        `).join('')}
+      </ol>
+    ` : '';
+
+    const cta = access.cta
+      ? `<a class="access-cta" ${linkAttrs(access.cta.url)}>${access.cta.label}</a>`
+      : '';
+
+    return `<h4>${access.title}</h4><p class="access-text">${access.text}</p>${steps}${cta}`;
+  }
+
   // Modal Open Handler
   function openProjectModal(id) {
     const project = PROJECTS_DATA.find(p => p.id === id);
@@ -228,6 +256,11 @@ document.addEventListener('DOMContentLoaded', () => {
     modalTagline.textContent = project.tagline;
     modalDesc.textContent = project.description;
 
+    if (modalAccess) {
+      modalAccess.hidden = !project.access;
+      modalAccess.innerHTML = project.access ? renderAccess(project.access) : '';
+    }
+
     // Feature highlights
     modalFeatures.innerHTML = project.highlights.map(h => `
       <li>
@@ -241,6 +274,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <span class="stack-tag" style="font-size: 0.8rem; padding: 0.35rem 0.75rem;">${s}</span>
     `).join('');
 
+    modalOverlay.querySelector('.modal-pane').scrollTop = 0;
     modalOverlay.classList.add('active');
     document.body.style.overflow = 'hidden';
   }

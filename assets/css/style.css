@@ -874,6 +874,99 @@ body {
   font-weight: 700;
 }
 
+/* Access block: test steps, request or product-site link */
+.modal-access {
+  border-color: var(--border-hover);
+}
+
+.modal-access h4 {
+  text-transform: none;
+  letter-spacing: -0.01em;
+  font-size: 1.05rem;
+  margin-bottom: 0.4rem;
+}
+
+.access-text {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-bottom: 1rem;
+}
+
+.access-steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.access-step {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-height: 48px;
+  padding: 0.6rem 0.9rem;
+  background: var(--bg-pill);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: 0.925rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.access-step:hover {
+  border-color: var(--border-hover);
+  background: var(--bg-card-hover);
+}
+
+.access-step-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--accent-indigo);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.access-step-label {
+  flex: 1;
+}
+
+.access-step-arrow {
+  color: var(--text-secondary);
+}
+
+.access-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.65rem 1.4rem;
+  background: var(--text-primary);
+  color: var(--bg-canvas);
+  border-radius: var(--radius-full);
+  font-size: 0.925rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.access-cta:hover {
+  opacity: 0.88;
+}
+
+.access-step:focus-visible,
+.access-cta:focus-visible {
+  outline: 2px solid var(--accent-indigo);
+  outline-offset: 3px;
+}
+
 .modal-feature-list {
   list-style: none;
   display: flex;
@@ -992,6 +1085,7 @@ body {
 
 .footer-nav {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 2rem;
   margin-bottom: 1.25rem;
@@ -1045,6 +1139,12 @@ body {
   }
   .pill-btn {
     white-space: nowrap;
+  }
+  .modal-overlay {
+    padding: 0.75rem;
+  }
+  .modal-pane {
+    padding: 1.4rem;
   }
   .search-field-wrapper {
     min-width: 100%;
