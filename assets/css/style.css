@@ -893,6 +893,54 @@ body {
   margin-bottom: 1rem;
 }
 
+.access-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 44px;
+  cursor: pointer;
+  list-style: none;
+  border-radius: var(--radius-sm);
+}
+
+.access-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.access-details summary h4 {
+  margin-bottom: 0;
+}
+
+.access-details summary::after {
+  content: "";
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin-right: 4px;
+  border-right: 2px solid var(--text-secondary);
+  border-bottom: 2px solid var(--text-secondary);
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.2s;
+}
+
+.access-details[open] summary::after {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.access-details[open] summary {
+  margin-bottom: 0.4rem;
+}
+
+.access-details summary:hover::after {
+  border-color: var(--text-primary);
+}
+
+.access-details summary:focus-visible {
+  outline: 2px solid var(--accent-indigo);
+  outline-offset: 2px;
+}
+
 .access-steps {
   list-style: none;
   display: flex;

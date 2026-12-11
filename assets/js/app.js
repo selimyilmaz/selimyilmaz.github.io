@@ -236,9 +236,19 @@ document.addEventListener('DOMContentLoaded', () => {
       ? `<a class="access-cta" ${linkAttrs(access.cta.url)}>${access.cta.label}</a>`
       : '';
 
-    const form = access.form ? renderAccessForm(access.form) : '';
+    const text = `<p class="access-text">${access.text}</p>`;
 
-    return `<h4>${access.title}</h4><p class="access-text">${access.text}</p>${steps}${cta}${form}`;
+    // Blocks with a request form stay collapsed until the title is clicked
+    if (access.form) {
+      return `
+        <details class="access-details">
+          <summary><h4>${access.title}</h4></summary>
+          ${text}${renderAccessForm(access.form)}
+        </details>
+      `;
+    }
+
+    return `<h4>${access.title}</h4>${text}${steps}${cta}`;
   }
 
   // Request form: posts to the PHP endpoint on selimyilmaz.com, the e-mail address always stays visible
