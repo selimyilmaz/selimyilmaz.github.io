@@ -236,7 +236,105 @@ document.addEventListener('DOMContentLoaded', () => {
       ? `<a class="access-cta" ${linkAttrs(access.cta.url)}>${access.cta.label}</a>`
       : '';
 
-    return `<h4>${access.title}</h4><p class="access-text">${access.text}</p>${steps}${cta}`;
+    const form = access.form ? renderAccessForm(access.form) : '';
+
+    return `<h4>${access.title}</h4><p class="access-text">${access.text}</p>${steps}${cta}${form}`;
+  }
+
+  // Request form: posts to the PHP endpoint on selimyilmaz.com, the e-mail address always stays visible
+  function renderAccessForm(form) {
+    return `
+      <form class="access-form" novalidate hidden>
+        <div class="access-row">
+          <label class="access-field"><span>Ad soyad / kurum</span>
+            <input name="name" type="text" maxlength="120" autocomplete="name" required></label>
+          <label class="access-field"><span>E-posta</span>
+            <input name="email" type="email" maxlength="200" autocomplete="email" inputmode="email" required></label>
+        </div>
+        <fieldset class="access-field">
+          <legend>Kullanacağınız platformlar</legend>
+          <div class="access-checks">
+            ${form.platforms.map(p => `<label><input type="checkbox" name="platforms[]" value="${p}"><span>${p}</span></label>`).join('')}
+          </div>
+        </fieldset>
+        <label class="access-field"><span>Kullanım amacınız</span>
+          <textarea name="purpose" rows="3" maxlength="2000" required></textarea></label>
+        <label class="access-captcha"><span class="access-question"></span>
+          <input name="captcha" type="text" inputmode="numeric" maxlength="3" autocomplete="off" required></label>
+        <div class="access-trap" aria-hidden="true"><label>Web siteniz <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+        <input name="token" type="hidden">
+        <p class="access-error" role="alert" hidden></p>
+        <button class="access-cta" type="submit">Talebi gönder</button>
+        <p class="access-note">Bilgileriniz yalnızca talebinizi yanıtlamak için kullanılır. <a href="https://selimyilmaz.com/blog/gizlilik-politikasi/" target="_blank" rel="noopener">Gizlilik politikası</a></p>
+      </form>
+      <p class="access-done" role="status" hidden>Talebiniz ulaştı, teşekkürler. Yazdığınız e-posta adresine dönüş yapacağım.</p>
+      <p class="access-mail">Doğrudan yazmak isterseniz: <a href="${form.mailto}">${form.email}</a></p>
+    `;
+  }
+
+  // Loads the verification question and wires the form; on any failure only the e-mail address remains
+  async function setupAccessForm(root, config) {
+    const form = root.querySelector('.access-form');
+    const errorBox = form.querySelector('.access-error');
+    const button = form.querySelector('button');
+    const showError = (text) => {
+      errorBox.textContent = text;
+      errorBox.hidden = !text;
+    };
+
+    const loadQuestion = async () => {
+      const res = await fetch(config.endpoint, { signal: AbortSignal.timeout(8000) });
+      const data = await res.json();
+      if (!data.configured) throw new Error('form not configured');
+      form.querySelector('.access-question').textContent = `Doğrulama: ${data.question}`;
+      form.elements.token.value = data.token;
+      form.elements.captcha.value = '';
+    };
+
+    try {
+      await loadQuestion();
+      root.querySelector('.access-text').textContent = config.text;
+      form.hidden = false;
+    } catch {
+      return;
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      showError('');
+
+      const invalid = form.querySelector(':invalid:not(fieldset)');
+      if (invalid) {
+        showError(invalid.name === 'email' && invalid.value ? 'Geçerli bir e-posta adresi yazın.' : 'Lütfen tüm alanları doldurun.');
+        invalid.focus();
+        return;
+      }
+      if (!form.querySelector('input[type="checkbox"]:checked')) {
+        showError('En az bir platform seçin.');
+        form.querySelector('input[type="checkbox"]').focus();
+        return;
+      }
+
+      button.disabled = true;
+      button.textContent = 'Gönderiliyor…';
+      try {
+        const res = await fetch(config.endpoint, { method: 'POST', body: new FormData(form), signal: AbortSignal.timeout(45000) });
+        const data = await res.json();
+        if (data.ok) {
+          form.hidden = true;
+          root.querySelector('.access-text').hidden = true;
+          root.querySelector('.access-done').hidden = false;
+          return;
+        }
+        showError(data.error || 'Talep gönderilemedi.');
+        await loadQuestion().catch(() => {});
+      } catch {
+        showError(`Bağlantı kurulamadı. ${config.email} adresine yazabilirsiniz.`);
+      } finally {
+        button.disabled = false;
+        button.textContent = 'Talebi gönder';
+      }
+    });
   }
 
   // Modal Open Handler
@@ -259,6 +357,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (modalAccess) {
       modalAccess.hidden = !project.access;
       modalAccess.innerHTML = project.access ? renderAccess(project.access) : '';
+      if (project.access?.form) setupAccessForm(modalAccess, project.access.form);
     }
 
     // Feature highlights
