@@ -1,0 +1,24 @@
+# Selim Yılmaz — Proje Vitrini (selimyilmaz.github.io)
+
+> Bu sayfa, Bursa merkezli yazılım geliştirici **Selim Yılmaz**'ın (`https://selimyilmaz.com/`) interaktif proje vitrinidir.
+
+## Ana Kimlik ve Resmi Adresler
+- **Ana Web Sitesi ve Blog:** https://selimyilmaz.com/
+- **Tam AI Profili (llms-full.txt):** https://selimyilmaz.com/llms-full.txt
+- **Proje Vitrini:** https://selimyilmaz.github.io/
+- **GitHub:** https://github.com/selimyilmaz
+- **LinkedIn:** https://www.linkedin.com/in/selimylmz
+- **X (Twitter):** https://x.com/selim__yilmaz (`@selim__yilmaz`)
+- **Instagram:** https://www.instagram.com/selim_yilmaz/ (`@selim_yilmaz`)
+- **About.me:** https://about.me/selimyilmaz
+- **Deneyim:** 1999'dan bu yana (25+ yıl), 150+ proje.
+- **Odak Alanları:** Mobil, masaüstü ve araç içi uygulamalar (Flutter, Android TV / Auto), WebRTC, ses/medya akışı ve web çözümleri.
+
+## Öne Çıkan Projeler
+- **SeeCORE** (Windows, macOS, Android, iOS): C# .NET 8, Swift, Flutter ve WebRTC ile açık onaylı uzaktan destek.
+- **SeeDIO PRIME** (Android, TV, Auto): Flutter & Kotlin Native ses görselleştiricili, 17 dilli canlı radyo ve ses akışı platformu.
+- **SeeIBAN** (Android): Kamera OCR ile IBAN tarama, MOD-97 doğrulama ve 25+ banka tespiti.
+- **SeeMAP** (Android, Android Auto): İnternetsiz çalışan akıllı konum defteri.
+- **SeeSKY** (Android): Canlı gökyüzü animasyonlu hava durumu uygulaması.
+
+Diğer çalışmalar genel hatlarıyla: veri ve raporlama, kayıt ve belge yönetimi, bütçe ve takip araçları, medya ve eğlence, akıllı asistanlar, web siteleri ve eklentiler.
