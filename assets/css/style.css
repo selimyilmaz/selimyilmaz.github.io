@@ -1244,7 +1244,8 @@ button.access-cta:disabled {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: blur(0.6px);
+  filter: blur(2.5px);
+  transform: scale(1.03); /* hide the soft edge the blur leaves */
 }
 
 .area-body {
