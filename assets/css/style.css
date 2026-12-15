@@ -10,7 +10,7 @@
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 
-  /* Executive Dark Theme (Default) */
+  /* Executive Dark Theme */
   --bg-canvas: #030712;
   --bg-canvas-subtle: #080d1a;
   --bg-card: rgba(13, 21, 38, 0.7);
@@ -1239,11 +1239,12 @@ button.access-cta:disabled {
   border-bottom: 1px solid var(--border-hairline);
 }
 
-.area-art svg {
+.area-art img {
   display: block;
   width: 100%;
   height: 100%;
-  filter: blur(3px);
+  object-fit: cover;
+  filter: blur(0.6px);
 }
 
 .area-body {
