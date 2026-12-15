@@ -65,13 +65,14 @@ const PROJECTS_DATA = [
     iconSrc: 'assets/img/projects/medsee-logo.png',
     iconBg: 'linear-gradient(135deg, rgba(124, 58, 237, 0.2), rgba(6, 182, 212, 0.1))',
     highlights: [
-      'Simülasyon yapın, sonucunu anlık görün: hedef net veya brüt bütçeyi girin, yeni katsayı ve tüm hakedişler anında hesaplansın',
+      'Simülasyon yapın, sonucunu anlık görün: farklı bütçe senaryolarını dağıtımdan önce deneyin, yeni katsayı ve tüm hakedişler anında hesaplansın',
+      'Verinizi yorumlayan karar desteği: grafiklerin yanında eğilimi, en sert artış ve düşüşleri, teşvik/taban dengesini yazıyla özetler',
+      'Ek ödemenin tüm adımları tek yerde: veri aktarımı ve dosya eşleştirme, gelir–dağıtım oranı, hakediş, analiz, komisyon kararı ve tebliğ',
       'Uçtan uca kişi borcu süreci: fark hesabı, tebliğ, faiz başlangıcı, tahsilat ve yazdırmaya hazır tebliğ tutanağı',
-      'Dijital komisyon masası: sürükle-bırak gündem, tek tıkla karara dönüştürme, belge çıktısı ve aranabilir karar arşivi',
+      'Dijital komisyon masası: sürükle-bırak gündem, karara dönüştürme, belge çıktısı ve aranabilir karar arşivi',
       'Akademik performans haritası: klinik ve bilimsel puanlarla birim verimliliği ve kadro türü karşılaştırması',
-      'Tek hesaplama kaynağı: formüller sunucuda tek yerde durur, web ve mobil aynı sonucu gösterir',
       'Kendi raporunu tasarla: 30’dan fazla sütundan serbest seçim, hazır şablonlar, biçimlendirilmiş Excel ve PDF',
-      'Toplantı salonu için yüksek kontrastlı barkovizyon teması; mobilde biyometrik kilit ve tutarları gizleyen gizlilik modu'
+      'Web ve mobilde aynı sonuç: formüller sunucuda tek yerde; rol bazlı yetki, biyometrik kilit ve tutarları gizleyen gizlilik modu'
     ]
   },
   {
