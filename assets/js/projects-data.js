@@ -65,13 +65,13 @@ const PROJECTS_DATA = [
     iconSrc: 'assets/img/projects/medsee-logo.png',
     iconBg: 'linear-gradient(135deg, rgba(124, 58, 237, 0.2), rgba(6, 182, 212, 0.1))',
     highlights: [
-      'Simülasyon yapın, sonucunu anlık görün: farklı bütçe senaryolarını dağıtımdan önce deneyin, yeni katsayı ve tüm hakedişler anında hesaplansın',
-      'Verinizi yorumlayan karar desteği: grafiklerin yanında eğilimi, en sert artış ve düşüşleri, teşvik/taban dengesini yazıyla özetler',
-      'Ek ödemenin tüm adımları tek yerde: veri aktarımı ve dosya eşleştirme, gelir–dağıtım oranı, hakediş, analiz, komisyon kararı ve tebliğ',
+      'Ek ödemenin tüm süreci tek yerde: veri aktarımı ve dosya eşleştirme, hakediş, dağıtım, analiz, komisyon kararı ve tebliğ',
+      'Gelir–gider dengesi tek ekranda: dönem geliri ile dağıtılan ek ödemeyi aylık, yıllık veya 5 yıllık aralıkta karşılaştırın',
+      'Geçmiş verinizle geleceği planlayın: trendleri görün, bütçe senaryolarını simüle edin, yeni katsayı ve hakedişler anında hesaplansın',
+      'Verinizi yorumlayan karar desteği: eğilimi, en sert artış ve düşüşleri, teşvik/taban dengesini yazıyla özetler',
       'Uçtan uca kişi borcu süreci: fark hesabı, tebliğ, faiz başlangıcı, tahsilat ve yazdırmaya hazır tebliğ tutanağı',
       'Dijital komisyon masası: sürükle-bırak gündem, karara dönüştürme, belge çıktısı ve aranabilir karar arşivi',
-      'Akademik performans haritası: klinik ve bilimsel puanlarla birim verimliliği ve kadro türü karşılaştırması',
-      'Kendi raporunu tasarla: 30’dan fazla sütundan serbest seçim, hazır şablonlar, biçimlendirilmiş Excel ve PDF',
+      'Akademik performans haritası ve 30’dan fazla sütundan serbest seçimli Excel/PDF raporlar',
       'Web ve mobilde aynı sonuç: formüller sunucuda tek yerde; rol bazlı yetki, biyometrik kilit ve tutarları gizleyen gizlilik modu'
     ]
   },
