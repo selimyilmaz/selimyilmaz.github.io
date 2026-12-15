@@ -20,6 +20,7 @@ Bu depo, **Selim YILMAZ** tarafından 25+ yıllık deneyimle geliştirilen 150'y
 | Proje | Platform | Sürüm | Teknoloji | Açıklama |
 | :--- | :--- | :--- | :--- | :--- |
 | **SeeCORE** | Windows • macOS • Android • iOS | `v1.0.35` | `C# .NET 8` `Swift` `Flutter` `WebRTC` | Açık onaylı, kendi kendine barındırılan sinyal/TURN sunuculu, kurumsal güvenlik duvarları arkasından bile çalışan uzak masaüstü monoreposu. |
+| **MedSEE** | Web • Android • iOS | `Web v19.3.3` / `Mobil v1.10.1` | `PHP 8` `MySQL` `Flutter` | Üniversite hastaneleri için ek ödeme analizi, kişi borcu tebliği, komisyon gündemi/karar takibi ve performans raporlama platformu; erişim talep üzerine. |
 | **SeeDIO PRIME** | Android • TV • Auto | `v1.42.2` | `Flutter` `Kotlin Native` `Dart` | Donanım seviyesinde çalışan gerçek zamanlı Kotlin ses görselleştiricili, 17 dilli radyo ve streaming platformu. |
 | **SeeIBAN** | Android | `v1.1.8` | `Flutter` `ML Kit OCR` `SQLite` | Kamera OCR ile anlık IBAN tarama, MOD-97 algoritmasıyla doğrulama, 25+ banka tespiti ve biyometrik kilitli cüzdan. |
 | **SeeMAP** | Android • Android Auto | `v3.1.5` | `Flutter` `Hive` `Firebase` | Android Auto entegrasyonlu, internetsiz çalışan (offline-first) akıllı konum, tarla sınırı ve rota yönetim defteri. |
