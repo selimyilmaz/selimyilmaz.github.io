@@ -71,7 +71,7 @@ const PROJECTS_DATA = [
       'Kendi raporunu tasarla: 30’dan fazla sütundan serbest seçim, hazır şablonlar, biçimlendirilmiş Excel ve PDF',
       'Akademik performans haritası: klinik ve bilimsel puanlarla birim verimliliği',
       'Gelir–gider dengesi tek ekranda: dönem geliri ile dağıtılan ek ödeme aylık, yıllık veya 5 yıllık; trendi yazıyla yorumlayan özetle',
-      'Birim, kişi ve ödeme analizleri: geçmiş dönem trendleri ve karşılaştırmalı grafikler',
+      'Dönem, kişi ve grup bazlı karşılaştırma: birden fazla kişiyi, birimi veya kadro grubunu aynı grafikte yan yana inceleyin',
       'Dijital komisyon masası: sürükle-bırak gündem, karara dönüştürme, belge çıktısı ve aranabilir karar arşivi',
       'Uçtan uca kişi borcu süreci: fark hesabı, tebliğ, faiz başlangıcı, tahsilat ve yazdırmaya hazır tebliğ tutanağı',
       'Veri aktarımı ve dosya eşleştirme, rol bazlı yetki; mobilde biyometrik kilit ve gizlilik modu'
