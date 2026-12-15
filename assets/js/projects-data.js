@@ -38,6 +38,41 @@ const PROJECTS_DATA = [
     ]
   },
   {
+    id: 'medsee',
+    access: {
+      title: 'MedSEE’yi yakından görmek ister misiniz?',
+      text: 'MedSEE herkese açık değildir. Üniversite hastaneleri erişim talep edebilir; her talep ayrıca değerlendirilir ve olumlu sonuçlanmayabilir. bilgi@selimyilmaz.com adresine kendinizden, kullanacağınız platformlardan ve kullanım amacınızdan kısaca söz edin; size e-postayla dönüş yapayım.',
+      form: {
+        endpoint: 'https://selimyilmaz.com/api/seecore-talep.php',
+        product: 'MedSEE',
+        text: 'MedSEE herkese açık değildir. Üniversite hastaneleri erişim talep edebilir; her talep ayrıca değerlendirilir ve olumlu sonuçlanmayabilir. Formu doldurun, size e-postayla dönüş yapayım.',
+        platforms: ['Web', 'Android', 'iOS'],
+        email: 'bilgi@selimyilmaz.com',
+        mailto: 'mailto:bilgi@selimyilmaz.com?subject=MedSEE%20eri%C5%9Fim%20talebi&body=Merhaba%2C%0D%0A%0D%0AMedSEE%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.%0D%0A%0D%0AAd%20soyad%20%2F%20kurum%3A%0D%0AKullanaca%C4%9F%C4%B1m%20platformlar%20(Web%2C%20Android%2C%20iOS)%3A%0D%0AKullan%C4%B1m%20amac%C4%B1m%3A%0D%0A'
+      }
+    },
+    title: 'MedSEE',
+    category: 'mobile',
+    categoryLabel: 'Sağlık & Karar Destek',
+    platforms: ['Web', 'Android', 'iOS'],
+    version: 'Web v19.3.3 / Mobil v1.10.1',
+    status: 'Talep Üzerine',
+    tagline: 'Ek Ödeme Analiz ve Karar Platformu',
+    description: 'Üniversite hastaneleri için ek ödeme (döner sermaye teşvik) analizi, kişi borcu tebliği, komisyon gündemi/karar takibi ve performans raporlama platformu. Mobil uygulaması hekim, birim yöneticisi ve komisyon üyeleri içindir.',
+    stack: ['PHP 8.2+', 'MySQL / MariaDB', 'Flutter', 'Riverpod', 'Chart.js'],
+    accent: '#7C3AED',
+    iconType: 'image',
+    iconSrc: 'assets/img/projects/medsee-logo.png',
+    iconBg: 'linear-gradient(135deg, rgba(124, 58, 237, 0.2), rgba(6, 182, 212, 0.1))',
+    highlights: [
+      'Dönem, birim ve kişi bazlı analiz; brüt ve net dağıtım grafikleri',
+      'Hedef bütçeye göre yeni katsayı ve hakedişleri hesaplayan simülasyon',
+      'Komisyon gündemi, karar arşivi ve kişi borcu tebliğ takibi',
+      'Serbest sütun seçimli raporlar, Excel ve PDF çıktısı',
+      'Rol bazlı yetkilendirme; mobilde biyometrik kilit ve gizlilik modu'
+    ]
+  },
+  {
     id: 'seedio-prime',
     access: {
       title: 'Teste katılın',

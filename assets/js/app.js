@@ -273,6 +273,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <input name="captcha" type="text" inputmode="numeric" maxlength="3" autocomplete="off" required></label>
         <div class="access-trap" aria-hidden="true"><label>Web siteniz <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
         <input name="token" type="hidden">
+        ${form.product ? `<input name="product" type="hidden" value="${form.product}">` : ''}
         <p class="access-error" role="alert" hidden></p>
         <button class="access-cta" type="submit">Talebi gönder</button>
         <p class="access-note">Bilgileriniz yalnızca talebinizi yanıtlamak için kullanılır. <a href="https://selimyilmaz.com/blog/gizlilik-politikasi/" target="_blank" rel="noopener">Gizlilik politikası</a></p>
@@ -296,6 +297,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const res = await fetch(config.endpoint, { signal: AbortSignal.timeout(8000) });
       const data = await res.json();
       if (!data.configured) throw new Error('form not configured');
+      // Until the endpoint knows this product, only the e-mail address is offered
+      if (config.product && !data.products?.includes(config.product)) throw new Error('product not supported');
       form.querySelector('.access-question').textContent = `Doğrulama: ${data.question}`;
       form.elements.token.value = data.token;
       form.elements.captcha.value = '';
