@@ -65,7 +65,7 @@ const PROJECTS_DATA = [
     iconSrc: 'assets/img/projects/medsee-logo.png',
     iconBg: 'linear-gradient(135deg, rgba(124, 58, 237, 0.2), rgba(6, 182, 212, 0.1))',
     highlights: [
-      'Bütçeden geriye hesap: dağıtılacak net veya brüt tutarı girin, yeni katsayı ve tüm hakedişler anında oluşsun',
+      'Simülasyon yapın, sonucunu anlık görün: hedef net veya brüt bütçeyi girin, yeni katsayı ve tüm hakedişler anında hesaplansın',
       'Uçtan uca kişi borcu süreci: fark hesabı, tebliğ, faiz başlangıcı, tahsilat ve yazdırmaya hazır tebliğ tutanağı',
       'Dijital komisyon masası: sürükle-bırak gündem, tek tıkla karara dönüştürme, belge çıktısı ve aranabilir karar arşivi',
       'Akademik performans haritası: klinik ve bilimsel puanlarla birim verimliliği ve kadro türü karşılaştırması',
