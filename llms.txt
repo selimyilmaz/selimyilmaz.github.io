@@ -15,7 +15,7 @@
 - **Odak Alanları:** Mobil, masaüstü ve araç içi uygulamalar (Flutter, Android TV / Auto), WebRTC, ses/medya akışı ve web çözümleri.
 
 ## Öne Çıkan Projeler
-- **SeeCORE** (Windows, macOS, Android, iOS): C# .NET 8, Swift, Flutter ve WebRTC ile açık onaylı uzaktan destek.
+- **SeeCORE** (Windows, macOS, Android): C# .NET 8, Swift, Flutter ve WebRTC ile açık onaylı uzaktan destek.
 - **MedSEE** (Web, Android, iOS): Üniversite hastaneleri için ek ödeme analizi, kişi borcu tebliği, komisyon gündemi/karar takibi ve performans raporlama platformu; erişim talep üzerine.
 - **SeeDIO PRIME** (Android, TV, Auto): Flutter & Kotlin Native ses görselleştiricili, 17 dilli canlı radyo ve ses akışı platformu.
 - **SeeIBAN** (Android): Kamera OCR ile IBAN tarama, MOD-97 doğrulama ve 25+ banka tespiti.
