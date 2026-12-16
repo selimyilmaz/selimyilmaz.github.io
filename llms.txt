@@ -1,6 +1,6 @@
 # Selim Yılmaz — Proje Vitrini (selimyilmaz.github.io)
 
-> Bu sayfa, Bursa merkezli yazılım geliştirici **Selim Yılmaz**'ın (`https://selimyilmaz.com/`) interaktif proje vitrinidir.
+> Bu sayfa, yazılım geliştirici **Selim Yılmaz**'ın (`https://selimyilmaz.com/`) interaktif proje vitrinidir.
 
 ## Ana Kimlik ve Resmi Adresler
 - **Ana Web Sitesi ve Blog:** https://selimyilmaz.com/
@@ -11,7 +11,7 @@
 - **X (Twitter):** https://x.com/selim__yilmaz (`@selim__yilmaz`)
 - **Instagram:** https://www.instagram.com/selim_yilmaz/ (`@selim_yilmaz`)
 - **About.me:** https://about.me/selimyilmaz
-- **Deneyim:** 1999'dan bu yana (25+ yıl), 150+ proje.
+- **Deneyim:** 25 yılı aşkın, 150'yi aşkın proje.
 - **Odak Alanları:** Mobil, masaüstü ve araç içi uygulamalar (Flutter, Android TV / Auto), WebRTC, ses/medya akışı ve web çözümleri.
 
 ## Öne Çıkan Projeler
