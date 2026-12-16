@@ -12,15 +12,15 @@ const PROJECTS_DATA = [
       form: {
         endpoint: 'https://selimyilmaz.com/api/seecore-talep.php',
         text: 'SeeCORE’a erişim talep üzerine veriliyor. Formu doldurun, size e-postayla dönüş yapayım.',
-        platforms: ['Windows', 'macOS', 'Android', 'iOS'],
+        platforms: ['Windows', 'macOS', 'Android'],
         email: 'bilgi@selimyilmaz.com',
-        mailto: 'mailto:bilgi@selimyilmaz.com?subject=SeeCORE%20deneme%20talebi&body=Merhaba%2C%0A%0ASeeCORE%27u%20denemek%20istiyorum.%0A%0AAd%20soyad%20%2F%20kurum%3A%0AKullanaca%C4%9F%C4%B1m%20platformlar%20(Windows%2C%20macOS%2C%20Android%2C%20iOS)%3A%0AKullan%C4%B1m%20amac%C4%B1m%3A%0A'
+        mailto: 'mailto:bilgi@selimyilmaz.com?subject=SeeCORE%20deneme%20talebi&body=Merhaba%2C%0A%0ASeeCORE%27u%20denemek%20istiyorum.%0A%0AAd%20soyad%20%2F%20kurum%3A%0AKullanaca%C4%9F%C4%B1m%20platformlar%20(Windows%2C%20macOS%2C%20Android)%3A%0AKullan%C4%B1m%20amac%C4%B1m%3A%0A'
       }
     },
     title: 'SeeCORE (Monorepo)',
     category: 'system',
     categoryLabel: 'Sistem & Uzak Masaüstü',
-    platforms: ['Windows', 'macOS', 'Android', 'iOS'],
+    platforms: ['Windows', 'macOS', 'Android'],
     version: 'v1.0.35',
     status: 'Kurumsal Dağıtım',
     tagline: 'Açık Onaylı, Uçtan Uca Şifreli Uzaktan Destek ve Kontrol Monoreposu',
